@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently building **Rail Widget** (cross-platform live train tracker) and AI developer tools<br>🌱 I’m currently focusing on **Backend Engineering, Platform Engineering, and Low-Level Systems**<br>🎓 Computer Science student at **Colman** & **Magshimim** Cyber Program alumni<br>⚡ Ex-**Unit 8200 DevOps & Systems Engineer** (3.6 years managing large-scale, mission-critical on-prem environments)<br>💬 Ask me about **Linux, Kubernetes/OpenShift, CI/CD, C/C++, Python, or System Architecture**<br>📫 Open to **Backend, Platform, or DevOps** roles
+🔭 I’m currently building **Rail Widget** (cross-platform live train tracker) and AI-powered developer tools<br>🌱 I’m currently focusing on **DevOps, Platform Engineering, and AI-assisted development**<br>🎓 Computer Science student at **Colman** & **Magshimim** Cyber Program alumni<br>⚡ Ex-**Unit 8200 DevOps & Systems Engineer** (3.6 years managing large-scale, mission-critical on-prem environments)<br>💬 Ask me about **Linux, Kubernetes/OpenShift, CI/CD, automation, or shipping fast with AI tools**<br>📫 Open to **DevOps & Platform Engineering** roles
 
 
 ## 🌐 Socials:
